@@ -1,0 +1,164 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build All Days",
+      "type": "shell",
+      "command": "zig",
+      "args": ["build"],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated"
+      }
+    },
+    {
+      "label": "Build Day 1",
+      "type": "shell",
+      "command": "zig",
+      "args": ["build", "day1"],
+      "group": "build",
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always"
+      }
+    },
+    {
+      "label": "Build Day 2",
+      "type": "shell",
+      "command": "zig",
+      "args": ["build", "day2"],
+      "group": "build",
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always"
+      }
+    },
+    {
+      "label": "Build Day 3",
+      "type": "shell",
+      "command": "zig",
+      "args": ["build", "day3"],
+      "group": "build",
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always"
+      }
+    },
+    {
+      "label": "Build Day 4",
+      "type": "shell",
+      "command": "zig",
+      "args": ["build", "day4"],
+      "group": "build",
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always"
+      }
+    },
+    {
+      "label": "Build Day 5",
+      "type": "shell",
+      "command": "zig",
+      "args": ["build", "day5"],
+      "group": "build",
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always"
+      }
+    },
+    {
+      "label": "Build Day 6",
+      "type": "shell",
+      "command": "zig",
+      "args": ["build", "day6"],
+      "group": "build",
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always"
+      }
+    },
+    {
+      "label": "Build Day 7",
+      "type": "shell",
+      "command": "zig",
+      "args": ["build", "day7"],
+      "group": "build",
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always"
+      }
+    },
+    {
+      "label": "Build Day 8",
+      "type": "shell",
+      "command": "zig",
+      "args": ["build", "day8"],
+      "group": "build",
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always"
+      }
+    },
+    {
+      "label": "Build Day 9",
+      "type": "shell",
+      "command": "zig",
+      "args": ["build", "day9"],
+      "group": "build",
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always"
+      }
+    },
+    {
+      "label": "Build Day 10",
+      "type": "shell",
+      "command": "zig",
+      "args": ["build", "day10"],
+      "group": "build",
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always"
+      }
+    },
+    {
+      "label": "Build Day 11",
+      "type": "shell",
+      "command": "zig",
+      "args": ["build", "day11"],
+      "group": "build",
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always"
+      }
+    },
+    {
+      "label": "Build Day 12",
+      "type": "shell",
+      "command": "zig",
+      "args": ["build", "day12"],
+      "group": "build",
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always"
+      }
+    },
+    {
+      "label": "Run Verify Answers",
+      "type": "shell",
+      "command": "zig",
+      "args": ["run", "verify_answers.zig"],
+      "group": "test",
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated"
+      }
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  // Zig Language Server settings
+  "zig.path": "zig",
+  "zig.enableZlsIntegration": true,
+  "zig.formattingProvider": "zls",
+  
+  // File associations
+  "files.associations": {
+    "*.zig": "zig"
+  },
+  
+  // Editor settings for Zig
+  "[zig]": {
+    "editor.defaultFormatter": "ziglang.vscode-zig",
+    "editor.formatOnSave": true,
+    "editor.tabSize": 4,
+    "editor.insertSpaces": true,
+    "editor.detectIndentation": false,
+    "editor.rulers": [100],
+    "editor.suggest.insertMode": "replace"
+  },
+  
+  // Exclude build artifacts from file watcher
+  "files.watcherExclude": {
+    "**/.zig-cache/**": true,
+    "**/zig-out/**": true,
+    "**/.zig-cache": true,
+    "**/zig-out": true
+  },
+  
+  // Search exclusions
+  "search.exclude": {
+    "**/.zig-cache": true,
+    "**/zig-out": true,
+    "**/zig-cache": true
+  },
+  
+  // File exclusions from explorer
+  "files.exclude": {
+    "**/.zig-cache": false,
+    "**/zig-out": false
+  },
+  "zig.buildOnSaveProvider": "off"
+}

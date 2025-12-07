@@ -1,0 +1,13 @@
+.{
+    .name = .day12,
+    .version = "0.0.0",
+    .fingerprint = 0x7ca0b31b4bd5f0f9,
+    .minimum_zig_version = "0.15.2",
+    .dependencies = .{},
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+        "puzzle.txt",
+    },
+}

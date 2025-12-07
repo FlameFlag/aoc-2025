@@ -1,0 +1,156 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run Current Day (Debug)",
+      "type": "lldb",
+      "request": "launch",
+      "program": "${workspaceFolder}/zig-out/bin/${input:dayName}",
+      "args": [],
+      "cwd": "${workspaceFolder}",
+      "preLaunchTask": "Build ${input:dayName}",
+      "console": "integratedTerminal",
+      "stopOnEntry": false
+    },
+    {
+      "name": "Run Day 1",
+      "type": "lldb",
+      "request": "launch",
+      "program": "${workspaceFolder}/zig-out/bin/day1",
+      "args": [],
+      "cwd": "${workspaceFolder}",
+      "preLaunchTask": "Build Day 1",
+      "console": "integratedTerminal",
+      "stopOnEntry": false
+    },
+    {
+      "name": "Run Day 2",
+      "type": "lldb",
+      "request": "launch",
+      "program": "${workspaceFolder}/zig-out/bin/day2",
+      "args": [],
+      "cwd": "${workspaceFolder}",
+      "preLaunchTask": "Build Day 2",
+      "console": "integratedTerminal",
+      "stopOnEntry": false
+    },
+    {
+      "name": "Run Day 3",
+      "type": "lldb",
+      "request": "launch",
+      "program": "${workspaceFolder}/zig-out/bin/day3",
+      "args": [],
+      "cwd": "${workspaceFolder}",
+      "preLaunchTask": "Build Day 3",
+      "console": "integratedTerminal",
+      "stopOnEntry": false
+    },
+    {
+      "name": "Run Day 4",
+      "type": "lldb",
+      "request": "launch",
+      "program": "${workspaceFolder}/zig-out/bin/day4",
+      "args": [],
+      "cwd": "${workspaceFolder}",
+      "preLaunchTask": "Build Day 4",
+      "console": "integratedTerminal",
+      "stopOnEntry": false
+    },
+    {
+      "name": "Run Day 5",
+      "type": "lldb",
+      "request": "launch",
+      "program": "${workspaceFolder}/zig-out/bin/day5",
+      "args": [],
+      "cwd": "${workspaceFolder}",
+      "preLaunchTask": "Build Day 5",
+      "console": "integratedTerminal",
+      "stopOnEntry": false
+    },
+    {
+      "name": "Run Day 6",
+      "type": "lldb",
+      "request": "launch",
+      "program": "${workspaceFolder}/zig-out/bin/day6",
+      "args": [],
+      "cwd": "${workspaceFolder}",
+      "preLaunchTask": "Build Day 6",
+      "console": "integratedTerminal",
+      "stopOnEntry": false
+    },
+    {
+      "name": "Run Day 7",
+      "type": "lldb",
+      "request": "launch",
+      "program": "${workspaceFolder}/zig-out/bin/day7",
+      "args": [],
+      "cwd": "${workspaceFolder}",
+      "preLaunchTask": "Build Day 7",
+      "console": "integratedTerminal",
+      "stopOnEntry": false
+    },
+    {
+      "name": "Run Day 8",
+      "type": "lldb",
+      "request": "launch",
+      "program": "${workspaceFolder}/zig-out/bin/day8",
+      "args": [],
+      "cwd": "${workspaceFolder}",
+      "preLaunchTask": "Build Day 8",
+      "console": "integratedTerminal",
+      "stopOnEntry": false
+    },
+    {
+      "name": "Run Day 9",
+      "type": "lldb",
+      "request": "launch",
+      "program": "${workspaceFolder}/zig-out/bin/day9",
+      "args": [],
+      "cwd": "${workspaceFolder}",
+      "preLaunchTask": "Build Day 9",
+      "console": "integratedTerminal",
+      "stopOnEntry": false
+    },
+    {
+      "name": "Run Day 10",
+      "type": "lldb",
+      "request": "launch",
+      "program": "${workspaceFolder}/zig-out/bin/day10",
+      "args": [],
+      "cwd": "${workspaceFolder}",
+      "preLaunchTask": "Build Day 10",
+      "console": "integratedTerminal",
+      "stopOnEntry": false
+    },
+    {
+      "name": "Run Day 11",
+      "type": "lldb",
+      "request": "launch",
+      "program": "${workspaceFolder}/zig-out/bin/day11",
+      "args": [],
+      "cwd": "${workspaceFolder}",
+      "preLaunchTask": "Build Day 11",
+      "console": "integratedTerminal",
+      "stopOnEntry": false
+    },
+    {
+      "name": "Run Day 12",
+      "type": "lldb",
+      "request": "launch",
+      "program": "${workspaceFolder}/zig-out/bin/day12",
+      "args": [],
+      "cwd": "${workspaceFolder}",
+      "preLaunchTask": "Build Day 12",
+      "console": "integratedTerminal",
+      "stopOnEntry": false
+    }
+  ],
+  "inputs": [
+    {
+      "id": "dayName",
+      "description": "Day name (e.g., day1, day2)",
+      "default": "day1",
+      "type": "promptString"
+    }
+  ]
+}
